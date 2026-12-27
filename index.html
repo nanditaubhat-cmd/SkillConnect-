@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SkillConnect — learn, connect, build and grow.">
+  <title>SkillConnect | Student Career Portal</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#">SkillConnect</a>
+    <nav><a href="#features">Features</a><a href="#community">Community</a><a href="#opportunities">Opportunities</a><a href="#about">About</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">LEARN • CONNECT • BUILD • GROW</p>
+      <h1>Your career journey<br><span>starts here.</span></h1>
+      <p>Learn new skills, build projects, connect with peers and prepare for opportunities — all in one student-focused space.</p>
+      <a class="button" href="#features">Explore SkillConnect</a>
+    </section>
+
+    <section id="features" class="section">
+      <div class="section-heading"><p class="eyebrow">ONE STUDENT HUB</p><h2>Explore SkillConnect</h2></div>
+      <div class="cards">
+        <article class="card"><b>💡 Skill development</b><p>Track learning goals, explore career paths and practise consistently.</p></article>
+        <article class="card"><b>🚀 Project collaboration</b><p>Share project ideas and find students with complementary skills.</p></article>
+        <article class="card"><b>🎓 Peer mentoring</b><p>Connect with students who can guide you in technical and career topics.</p></article>
+        <article class="card"><b>📄 Career preparation</b><p>Build a resume, record achievements and practise interview answers.</p></article>
+      </div>
+    </section>
+
+    <section id="community" class="section split">
+      <div><p class="eyebrow">CONNECT</p><h2>Student community</h2><p>Add yourself to the demo student directory and discover a project team.</p></div>
+      <form id="student-form" class="panel">
+        <h3>Join the student network</h3>
+        <label>Name<input name="name" required placeholder="Your name"></label>
+        <label>College / branch / skills<input name="details" required placeholder="College, CSE, Python..."></label>
+        <button class="button" type="submit">Add student</button>
+        <p id="student-status" class="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="section split">
+      <div><p class="eyebrow">BUILD TOGETHER</p><h2>Find project partners</h2><p>Post an idea and the skills you need in teammates.</p></div>
+      <form id="project-form" class="panel">
+        <h3>Post a project idea</h3>
+        <label>Project idea<input name="title" required placeholder="Smart attendance system"></label>
+        <label>Skills needed<input name="skills" required placeholder="JavaScript, UI design"></label>
+        <label>Contact / group detail<input name="contact" placeholder="College club or group details"></label>
+        <button class="button" type="submit">Post requirement</button>
+        <p id="project-status" class="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="section split">
+      <div><p class="eyebrow">GUIDE & GROW</p><h2>Peer mentor connect</h2><p>Share the topics you can help juniors learn.</p></div>
+      <form id="mentor-form" class="panel">
+        <h3>Create mentor profile</h3>
+        <label>Name<input name="name" required placeholder="Mentor name"></label>
+        <label>Topics<input name="topics" required placeholder="Python, DSA, resume"></label>
+        <label>Year / branch<input name="details" placeholder="3rd year, CSE"></label>
+        <button class="button" type="submit">Add mentor</button>
+        <p id="mentor-status" class="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section id="opportunities" class="section">
+      <div class="section-heading"><p class="eyebrow">TAKE THE NEXT STEP</p><h2>Career opportunities</h2></div>
+      <div class="cards">
+        <article class="card"><b>💼 Jobs</b><p>Explore graduate and entry-level roles.</p><a href="https://www.ncs.gov.in/" target="_blank" rel="noreferrer">National Career Service ↗</a></article>
+        <article class="card"><b>🎓 Internships</b><p>Find practical learning opportunities.</p><a href="https://internship.aicte-india.org/" target="_blank" rel="noreferrer">AICTE Internship Portal ↗</a></article>
+        <article class="card"><b>🏆 Hackathons</b><p>Build, compete and learn with a team.</p><a href="https://devfolio.co/" target="_blank" rel="noreferrer">Devfolio ↗</a></article>
+      </div>
+      <form id="opportunity-form" class="panel opportunity-form">
+        <h3>Save an opportunity</h3>
+        <label>Opportunity name<input name="title" required placeholder="Campus hackathon"></label>
+        <label>Type<input name="type" required placeholder="Job, internship or event"></label>
+        <label>Official URL<input name="url" type="url" placeholder="https://..."></label>
+        <button class="button" type="submit">Save opportunity</button>
+        <p id="opportunity-status" class="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section id="about" class="section about">
+      <p class="eyebrow">WHY SKILLCONNECT?</p><h2>From learning to career-ready</h2>
+      <p>SkillConnect brings skill development, project building, peer support and career preparation into one student-friendly journey.</p>
+      <div class="steps"><span>01 Assess</span><span>02 Learn</span><span>03 Practise</span><span>04 Build</span><span>05 Connect</span><span>06 Grow</span></div>
+    </section>
+    <section class="section">
+      <h2>Community activity</h2>
+      <div class="stats"><div><strong id="students-count">0</strong><span>Students</span></div><div><strong id="projects-count">0</strong><span>Projects</span></div><div><strong id="mentors-count">0</strong><span>Mentors</span></div><div><strong id="opportunities-count">0</strong><span>Opportunities</span></div></div>
+      <p id="api-status" class="status" aria-live="polite">Connecting to SkillConnect API…</p>
+    </section>
+  </main>
+  <footer>SkillConnect © 2026 · Learn • Connect • Build • Grow</footer>
+  <script src="app.js"></script>
+</body>
+</html>
